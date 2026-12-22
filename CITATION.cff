@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Для цитирования репозитория используйте эти сведения."
+type: software
+title: "Orbit128: последовательные и параллельные генераторы псевдослучайных чисел"
+authors:
+  - family-names: "Дворников"
+    given-names: "Александр Николаевич"
+    alias: "Archtersim"
+    website: "https://github.com/Archtersim"
+repository-code: "https://github.com/Archtersim/Orbit128"
+url: "https://github.com/Archtersim/Orbit128"
+license: MIT
+abstract: >-
+  Последовательная реализация, параллельные реализации OpenMP,
+  варианты с нативной 128-битной арифметикой и четырьмя цепочками,
+  а также CUDA-реализация мультипликативного конгруэнтного генератора
+  с состоянием 128 бит и модулем 2^128.
+keywords:
+  - "генераторы псевдослучайных чисел"
+  - "Orbit128"
+  - "OpenMP"
+  - "CUDA"
+  - "128-битная арифметика"

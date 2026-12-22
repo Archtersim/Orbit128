@@ -1,0 +1,122 @@
+{
+  "source_repository": "Archtersim/Orbit128",
+  "source_commit": "7752602b4258658b30c81b0b2b31f6ce785b35ac",
+  "platform": "Windows x64 and Linux x86-64",
+  "cpu_versions": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "cuda_version": 5,
+  "msvc": "19.50.35730.0 /O2 /MD",
+  "gcc": "16.1.0 MSYS2 UCRT64 -O3 -fopenmp",
+  "cuda": "13.3.33; MSVC /MD; sm_86 + compute_86 PTX",
+  "generator_sources_in_package": false,
+  "pdb_files_included": false,
+  "lto": false,
+  "coff_metadata": "Standard MSVC/NVCC object metadata and symbols remain; no source text or PDB is included.",
+  "api": "C declarations; caller-owned output array; initial state resets on each call",
+  "implementation_changes": "Library entry points replace CLI/file output; logical OpenMP block loop handles reduced actual teams; same arithmetic and sequences.",
+  "validated": {
+    "cpu_versions_all_thread_counts": true,
+    "threads": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "sizes": 23,
+    "independent_python_exact_values_per_compiler": 10003,
+    "c_and_cpp_linking": true,
+    "reduced_openmp_team": true,
+    "cuda_blocks": [
+      32,
+      64,
+      256,
+      1024
+    ],
+    "example_all_versions_count": 10000000,
+    "source_free_cmake_consumers": [
+      "GCC",
+      "MSVC",
+      "MSVC+CUDA"
+    ],
+    "add_subdirectory_integration": [
+      "GCC",
+      "MSVC"
+    ],
+    "linux": {
+      "versions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cpu_thread_counts": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "reduced_openmp_team": true,
+      "sizes": 23,
+      "cuda_blocks": [
+        32,
+        64,
+        256,
+        1024
+      ],
+      "independent_python_exact_values": 10003,
+      "windows_sequence_exact_match": true,
+      "c_and_cpp_linking": true,
+      "direct_gcc_and_nvcc_linking": true,
+      "cmake_cpu_and_cuda_consumers": true,
+      "add_subdirectory_cuda_and_cpu": true,
+      "examples_count": 10000000,
+      "object_format_verified": "ELF64 x86-64"
+    }
+  },
+  "libraries": {
+    "lib/gcc-ucrt64/liborbit128.a": {
+      "bytes": 16940,
+      "sha256": "0f5b4304fc917e92d7e539cfa81493d8d914db9e5a9610af086b6b03844bc458"
+    },
+    "lib/linux-x64/liborbit128.a": {
+      "bytes": 21420,
+      "sha256": "3bcf55c326ccae2c168079f7f4efd41017aa9e807c89740abc4f9580fad0316e"
+    },
+    "lib/linux-x64/liborbit128_cuda.a": {
+      "bytes": 19394,
+      "sha256": "c08e0c9c2ec62d6b950cbb7e7f4ba46dfeba882cfb4174ff9f8c28c6b3f7b0bf"
+    },
+    "lib/msvc-x64/orbit128.lib": {
+      "bytes": 163928,
+      "sha256": "d3f958648ecc168b945e9736624170705f5a371a6e750b9e4823fcfa9a84d6a7"
+    },
+    "lib/msvc-x64/orbit128_cuda.lib": {
+      "bytes": 43180,
+      "sha256": "eb6bae9bb34d75e2ae2b0f8301437ba231bcdbbf1248ea7e3ee18ad1f2ac5c94"
+    }
+  },
+  "platforms": [
+    "Windows x64",
+    "Linux x86-64"
+  ],
+  "linux": {
+    "distribution": "Ubuntu 24.04.5 LTS (WSL2)",
+    "architecture": "x86-64 ELF64",
+    "gcc": "13.3.0",
+    "glibc_build_version": "2.39",
+    "cuda": "13.3.73",
+    "gpu_code": [
+      "sm_86",
+      "compute_86 PTX"
+    ],
+    "position_independent_code": true,
+    "compiler_flags": "GCC -O3 -std=c++17 -fopenmp -fPIC -fno-lto; v4 -mavx2 -mbmi2 -mfma",
+    "cuda_flags": "NVCC -O3 -std=c++17 -Xcompiler=-fPIC,-fno-lto",
+    "gpu_test": "NVIDIA GeForce RTX 3090, Windows/WSL driver 621.47"
+  }
+}
